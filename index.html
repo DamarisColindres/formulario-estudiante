@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Estudiante</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="formulario">
+
+    <h1>Registro de Estudiante</h1>
+
+    <form id="formularioEstudiante">
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" required>
+
+        <label for="carne">Carné</label>
+        <input type="text" id="carne" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" required>
+
+        <label for="carrera">Carrera</label>
+        <select id="carrera" required>
+            <option value="">Seleccione una carrera</option>
+            <option>Ingeniería en Sistemas</option>
+            <option>Ingeniería Industrial</option>
+            <option>Administración de Empresas</option>
+        </select>
+
+        <label for="semestre">Semestre</label>
+        <select id="semestre" required>
+            <option value="">Seleccione</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+
+        <label for="fecha">Fecha de nacimiento</label>
+        <input type="date" id="fecha" required>
+
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" rows="4"></textarea>
+
+        <div class="botones">
+            <button type="submit">Guardar</button>
+            <button type="reset">Limpiar</button>
+        </div>
+
+        <button type="button" class="imprimir" onclick="imprimirFormulario()">
+            Imprimir
+        </button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
